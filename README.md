@@ -32,7 +32,7 @@ BLDC 모터의 초기 베어링 결함은 육안 검사나 단순 임계값 기�
 
 소리, 진동 및 IMU의 3축 가속도 데이터를 수집하여 총 5개 센서 신호를 구성하였다. 센서별 윈도우 분할과 정규화, FFT 변환을 통해 시간 영역 5개와 주파수 영역 5개의 독립 입력을 생성하였다. 각 입력의 특징을 개별적으로 추출한 후 결합하여 normal, sound_fault, vib_fault, imu_fault의 4개 클래스를 분류하도록 구성하였다. 실시간 진단은 ROS2 Publisher/Subscriber 구조를 활용하였다.
 <p align="center">
-  <img src="assets/framework.jpg" width="80%">
+  <img src="assets/framework.jpg" width="70%">
 </p>
 
 ## Detailed Implementation
@@ -44,7 +44,7 @@ BLDC 모터의 초기 베어링 결함은 육안 검사나 단순 임계값 기�
 - 모델 학습 및 평가: 클래스 비율을 유지한 데이터 분할, Adam 기반 모델 학습 및 Accuracy·Confusion Matrix 기반 성능 평가
 - 실시간 진단 시스템: 학습 모델 및 전처리 설정 저장, ROS2 Topic 기반 센서 데이터 송수신 및 실시간 고장진단 구현
 <p align="center">
-  <img src="assets/confusion_matrix.png" width="60%">
+  <img src="assets/confusion_matrix.png" width="50%">
 </p>
 
 ## Achievements
