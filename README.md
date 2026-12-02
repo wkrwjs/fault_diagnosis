@@ -44,7 +44,7 @@ BLDC 모터의 초기 베어링 결함은 육안 검사나 단순 임계값 기�
 - 모델 학습 및 평가: 클래스 비율을 유지한 데이터 분할, Adam 기반 모델 학습 및 Accuracy·Confusion Matrix 기반 성능 평가
 - 실시간 진단 시스템: 학습 모델 및 전처리 설정 저장, ROS2 Topic 기반 센서 데이터 송수신 및 실시간 고장진단 구현
 <p align="center">
-  <img src="assets/confusion_matrix.png" width="30%">
+  <img src="assets/confusion_matrix.png" width="40%">
 </p>
 
 ## Achievements
